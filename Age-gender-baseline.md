@@ -1,5 +1,61 @@
 age/gender baseline
 
+```json
+"use strict";
+
+module.exports = {
+    "app": {
+        "format": "csv",
+        "write_to_file": true
+    },
+    "index": {
+        "default": {
+            "id": "",
+            "auth": {
+                "username": "",
+                "api_key": ""
+            }
+        },
+        "baseline": {
+            "id": "",
+            "auth": {
+                "username": "",
+                "api_key": ""
+            }
+        }
+    },
+    "analysis": {
+        "freqDist": [
+            {
+                "merged_custom_nested": [
+                    {
+                        "index": "baseline",
+                        "id":"baseline",
+                        "target": "fb.author.age",
+                        "threshold": 6,
+                        "child": {
+                            "target": "fb.author.gender",
+                            "threshold": 2
+                        }
+                    },
+                    {
+                        "id":"batmanVsuperman",
+                        "target": "fb.author.age",
+                        "threshold": 6,
+                        "child": {
+                            "target": "fb.author.gender",
+                            "threshold": 2
+                        }
+                    }
+                ]
+            }
+        ],
+        "timeSeries": [
+
+        ]
+    }
+};
+```
 ```javascript
 "use strict";
 
