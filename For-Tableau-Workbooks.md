@@ -1,17 +1,35 @@
-There will be additions to pepp to address two main categories of Tableau Workbooks:
+## PEPP additions for Tableau Workbooks
+
+There will be additions to PEPP to address two main categories of Tableau Workbooks:
 * Target-based (first priority)
 * Use Case-based
 
 These workbooks will be "bite-sized" so everyone can pick and choose and use/combine as needed.
 
-Target-based workbooks include:
+### Target-based workbooks include:
 * Domains/Links (with age-gender tornados)
 * Categories/Topics
 * Baselines (age-gender)
-* Volumes (lots of different aspects over time such as interactions, gender, age, topics, links, etc.) 
+     * Age-Gender
+     * VEDO Tags
+* Volumes over Time (lots of different aspects over time such as interactions, gender, age, topics, links, etc.) 
+     * Interactions over time
+     * Interactions by Gender over time
+     * Interactions by Age over time
+     * Interactions by Country over time
+     * Interactions by Region over time
+     * Interactions by Hashtags over time
+     * Interactions by Links over time
+     * Interactions by Topics over time
+     * Interactions by Sentiment over time
+     * Interactions by Sentiment by Gender over time
+     * Interactions by Sentiment by Age over time
+     * Interactions by Sentiment by Region over time
+     * Interactions by Sentiment by Topics over time
+     * Interactions by Sentiment by Hashtags over time
+     * Interactions by Sentiment by Links over time
 * Sentiment
 
-Use Case-based workbooks include:
+### Use Case-based workbooks include:
 * FB34 use case scenarios as visualized from sandbox indexes
 * Other use cases
-
