@@ -12,7 +12,7 @@ These workbooks will be "bite-sized" so everyone can pick and choose and use/com
 * Baselines (age-gender)
      * Age-Gender
      * VEDO Tags
-* Volumes over Time (lots of different aspects over time such as interactions, gender, age, topics, links, etc.) 
+* Volumes over Time
      * Interactions over time
      * Interactions by Gender over time
      * Interactions by Age over time
