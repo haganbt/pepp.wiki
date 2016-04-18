@@ -32,11 +32,11 @@ These workbooks will be "bite-sized" so everyone can pick and choose and use/com
 
 ### Use Case-based workbooks include:
 * Use case scenarios
-     * Brand Analysis
-     * Products & Features
-     * Industry & Topic
-     * Audience
-     * Behavior
-     * Influencers
-     * Links & Shares
-     * Concept Exploration
+     * Brand Analysis - Understand a brand's marketing and product initiatives and share of voice
+     * Products & Features - Identify the products and features driving consumer engagement
+     * Industry & Topic - Research client history and related topic for brand strategy and creative planning
+     * Audience - Understand your engaged audience broken down by age, gender and geography
+     * Behavior - Explore audience engagement with a brand topic or activity
+     * Influencers - Discover the third party websites and celebrities driving the story
+     * Links & Shares - Learn which content is resonating more effectively
+     * Concept Exploration - Test and explore new creative concepts and messages
