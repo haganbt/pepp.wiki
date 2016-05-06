@@ -2,4 +2,4 @@
 * Brand Reputation Management
 
 ## Content & Media Analysis
-* Topic Analysis
+* [Topic Analysis](Topic Analysis)
