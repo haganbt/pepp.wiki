@@ -1,0 +1,1 @@
+* 2016-08-30 - v2.02 - Fix to custom nested queries not correctly inheriting filters.
