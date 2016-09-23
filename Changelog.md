@@ -1,5 +1,5 @@
 * 2016-09-22 - v2.2.2 - added a summary table for request types and their total volumes
-* 2016-09-22 - v2.2.1 - fixed baselining for analysis tags, renamed csv baseline header field
+* 2016-09-22 - v2.2.1 - fix to baselining analysis tags, renamed csv baseline header
 * 2016-09-20 - v2.2.0 - add support for Analysis Tags
 * 2016-08-31 - v2.1.0 - add support for self baselining to nested queries.
 * 2016-08-31 - v2.0.3 - tweaks to task collection timings to reduce number of api calls.
