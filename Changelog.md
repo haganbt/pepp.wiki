@@ -1,3 +1,4 @@
+* 2016-09-22 - v2.2.3 - cleanup CLI output.
 * 2016-09-22 - v2.2.2 - added a summary table for request types and their total volumes
 * 2016-09-22 - v2.2.1 - fix to baselining analysis tags, renamed csv baseline header
 * 2016-09-20 - v2.2.0 - add support for Analysis Tags
