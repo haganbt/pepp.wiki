@@ -1,3 +1,4 @@
+* 2016-10-10 - v2.2.4 - Expose the correct GET request from /task on error response.
 * 2016-09-22 - v2.2.3 - cleanup CLI output.
 * 2016-09-22 - v2.2.2 - added a summary table for request types and their total volumes
 * 2016-09-22 - v2.2.1 - fix to baselining analysis tags, renamed csv baseline header
