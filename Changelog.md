@@ -1,3 +1,4 @@
+* 2016-10-25 - Fix to unhandled promise rejection warning. Closes #101
 * 2016-10-19 - Fix to baseline calculations where commas in strings were breaking totals.
 * 2016-10-10 - v2.2.5 - Add failed GET retry logic and improve handling of failed tasks. See https://github.com/haganbt/pepp/pull/102
 * 2016-10-10 - v2.2.4 - Expose the correct GET request from /task on error response.
