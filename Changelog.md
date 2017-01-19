@@ -1,3 +1,4 @@
+* 2017-01-19 - Individual tasks can be assigned to a group and executed in sets.
 * 2016-11-07 - Fix so that quotes are correctly escaped within dynamic filters (generated from custom nested queries)
 * 2016-10-31 - Return correct response code when task status is failed.
 * 2016-10-25 - Fix to unhandled promise rejection warning. Closes #101
