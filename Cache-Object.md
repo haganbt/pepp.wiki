@@ -1,9 +1,51 @@
 
 
 
-### Single and nested tasks
+### Single and Nested Tasks
 
 Merge key is a number e.g."0" depending on how many result sets are expected.
+
+```json
+{
+  "CACHE_ID": {
+    "MERGE_KEY": {
+      "result1": {},
+      "result2": {}
+    }
+  }
+}
+```
+
+Example: 
+
+```json
+{
+  "xyz": {
+    "0": {
+      "high-tech": {
+        "interactions": 1,
+        "unique_authors": 1
+      },
+      "finance": {
+        "interactions": 1,
+        "unique_authors": 1
+      }
+    },
+    "1": {
+      "male": {
+        "interactions": 1,
+        "unique_authors": 1
+      },
+      "female": {
+        "interactions": 1,
+        "unique_authors": 1
+      }
+    }
+  }
+}
+```
+
+### Merged Tasks
 
 ```json
 {
