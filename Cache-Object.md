@@ -47,6 +47,8 @@ Example:
 
 ### Merged Tasks
 
+Merge key is a number + "merged" e.g."0_merged" based on how many result sets are sent to the cache:
+
 ```json
 {
   "CACHE_ID": {
