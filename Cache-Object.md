@@ -3,7 +3,7 @@
 
 ### Single and Nested Tasks
 
-Merge key is a number e.g."0" depending on how many result sets are expected.
+Merge key is a number e.g."0" based on how many result sets are sent to the cache:
 
 ```json
 {
